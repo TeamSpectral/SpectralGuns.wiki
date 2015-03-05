@@ -1,6 +1,6 @@
 > This page is still being worked on.
 
-![](https://raw.githubusercontent.com/TeamSpectral/SpectralGuns/master/sigurd/1.1/src/main/resources/assets/spectralguns/textures/items/gun_placeholder.png)### Gun recipe
+### ![](https://raw.githubusercontent.com/TeamSpectral/SpectralGuns/master/sigurd/1.1/src/main/resources/assets/spectralguns/textures/items/gun_placeholder.png) Gun recipe
 To craft a gun you need a barrel, a magazine and a trigger mechanism. Optionally, you can also include a scope. The recipe is shapeless.
 
 ***
