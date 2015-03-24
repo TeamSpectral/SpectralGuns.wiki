@@ -23,7 +23,9 @@ Shoots snowballs, with low damage, potentially many projectiles (depending on ti
 Crafted with two blocks of the chosen material in the top-left and bottom-left (wooden logs, iron blocks, gold blocks or diamond blocks), two ingots of the material (wooden planks, iron ingots, gold ingots or diamonds) in the top and bottom, a magazine of the lesser tier or a dispenser if lowest tier in the middle, a snow block in the left, some gunpowder in the right and a glass container in the top-left. 
 
 `BiC`
+
 `SMP`
+
 `B i`
 
 #### Barrel (required): #
