@@ -1,26 +1,38 @@
 `This page is still being worked on.`
 
-### Gun recipe
-To craft a gun you need a barrel, a magazine and a trigger mechanism. Optionally, you can also include a scope. The recipe is shapeless.
+### Gun recipe: #
+To craft a gun you need a barrel, a magazine and a trigger mechanism. Optionally, you can also include one scope, one grip, one stock, one reload mechanism, and up to five addons.
 
 ***
 
-### Barrel
-Barrels help shooting with more accuracy, making it easier to use. The thinnest barrels are more accurate, and wider may not be. Wider barrels may also shoot multiple projectiles at once, going in slightly different directions, also making it easier to hit. The different sizes are Thin, normal, wide and musket. The bigger the barrel is, the more spreads the projectiles.
+### Gun Components: #
+Components to be used for your modular gun. Mix and match. Keep in mind, some components are not capatible with some other components, materials, or component types, and you can only have a limited amount of most of them. Some component types are optional, while others are required for the gun to work and be craftable. They all have pros and cons, or require rarer materials. Wether or not that is worth it is up to you and what tactic you choose to go for. The choice is yours.
 
-Recipes to be added.
+#### Magazine (required): #
+Holds ammunition and is where the projectile is fired from. Depending on what magazine you choose, you can use whatever projectile you want, and trade in slow firing speed and high recoil with more projectiles, higher capacity, and more power. The three different materials/tiers are generally wood, iron, gold and diamond. 
 
-***
+##### Snowball: #
+Shoots snowballs, with low damage, potentially many projectiles (depending on tier), low recoil, and high rate of fire. Good for rapid-fire weapons, and higher tiers are good with barrels that give much spread, as they fire a large amount of projectiles. The projectiles are shot with a pretty low amount of force, however. Covers your target's vision with snow, too. The ammunition is cheap to get if you are in the right biome, which is a good thing if you are playing with limited resources. 
 
-### Magazine
+###### available in: #
+- Wood
+- Iron
+- Gold
+- Diamond
+
+Crafted with two blocks of the chosen material in the top-left and bottom-left (wooden logs, iron blocks, gold blocks or diamond blocks), two ingots of the material (wooden planks, iron ingots, gold ingots or diamonds) in the top and bottom, a magazine of the lesser tier or a dispenser if lowest tier in the middle, a snow block in the left, some gunpowder in the right and a glass container in the top-left. 
+
+`BiC`
+`SMP`
+`B i`
+
+#### Barrel (required): #
+Barrels are used to guide the projectile to make sure it goes in the right direction. The thinner barrel, the better accuracy. Wider barrels can be good, too, though. If your gun fires multiple projectiles, they will spray in every direction, and you can hit multiple targets at once. There are three different sizes: thin, normal, wide and musket. The better the material, the less friction, and thus the projectile looses less power. 
+
+#### Trigger mechanism (required): #
+
 Soon to be added.
 
-***
+#### Scope: #
 
-### Trigger mechanism
-Soon to be added.
-
-***
-
-### Scope
 Soon to be added.
