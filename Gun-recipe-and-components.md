@@ -8,7 +8,7 @@ To craft a gun you need a barrel, a magazine and a trigger mechanism. Optionally
 ### Gun Components: #
 Components to be used for your modular gun. Mix and match. Keep in mind, some components are not capatible with some other components, materials, or component types, and you can only have a limited amount of most of them. Some component types are optional, while others are required for the gun to work and be craftable. They all have pros and cons, or require rarer materials. Wether or not that is worth it is up to you and what tactic you choose to go for. The choice is yours.
 
-#### Magazine (required): #
+#### Magazine (required) (max: 1): #
 Holds ammunition and is where the projectile is fired from. Depending on what magazine you choose, you can use whatever projectile you want, and trade in slow firing speed and high recoil with more projectiles, higher capacity, and more power. The three different materials/tiers are generally wood, iron, gold and diamond. 
 
 ##### Snowball #
@@ -143,13 +143,164 @@ Crafted with four ingots (iron ingots, gold ingots or diamonds) in the top, top-
 ##### Eggs #
 -upcoming-
 
-#### Barrel (required): #
+#### Trigger mechanism (required) (max: 1): #
+Used to fire your projectile from the magazine. Obtainable in the materials wood, iron and gold. The better, the less delay between when you hit right click, and the projectile is fired (response time).
+
+##### Standard #
+the better tier, the less response time. as simple as that. 
+
+###### available in: #
+- Wood 
+- Iron 
+- Gold 
+
+###### recipe: #
+Crafted with 2 nuggets (sticks in case of wood) on the top and top-left, 3 ingots (a block of wooden planks in case of wood) in the rightmost collumn, a lever in the left, a gear in the middle, and a tripwire hook in the bottom.
+
+`nni`
+
+`LGi`
+
+` h `
+
+##### Boosted #
+Like the standard ones, but powered by redstone. Half the response time, double fire rate, and more power, but doubles recoil.
+
+###### available in: #
+- Wood 
+- Iron 
+- Gold 
+
+###### recipe: #
+Crafted using simply a piece of redstone and the standard variant in a shapeless recipe.
+
+##### Automatic #
+An alternative to the boosted variant, which allows you to fire really rapidly! Hold down right click to keep firing instead of having to click for every shot. It doubles rate of fire, just like its boosted counterpart, but has a few downsides. Recoil is tripled, and delay is 1/3 bigger. 
+
+###### available in: #
+- Wood 
+- Iron 
+- Gold 
+
+###### recipe: #
+Crafted with the standard variant, with 2 gears on top and bottom of it of the right material, and a piece of redstone on the right of it.
+
+`G `
+`TR`
+`G `
+
+#### Barrel (required) (max: 1): #
 Barrels are used to guide the projectile to make sure it goes in the right direction. The thinner barrel, the better accuracy. Wider barrels can be good, too, though. If your gun fires multiple projectiles, they will spray in every direction, and you can hit multiple targets at once. There are three different sizes: thin, normal, wide and musket. The better the material, the less friction, and thus the projectile looses less power. 
 
-#### Trigger mechanism (required): #
+##### Standard #
+###### obtainable in: #
+- Wood 
+- Iron 
+- Gold 
+- Diamond 
 
-Soon to be added.
+Normal version is crafted with six of the ingot (or a block of wooden planks if wood, or a diamond, if, well uhh, diamond) in this shape:
 
-#### Scope: #
+`III`
 
-Soon to be added.
+`   `
+
+`III`
+
+thin version is crafted with two of the same normal verison barrels are combined horizontally.
+
+`BB`
+
+wide version is the same, but vertically. 
+
+`B`
+
+`B`
+
+and the scatter one is crafted with a normal barrel on the left and a wide barrel on the right, horizontally .
+
+`Bb`
+
+##### Railgun #
+-upcoming-
+
+#### Aim (max: 1): #
+Helps you aim better. Scopes will also allow you to zoom in. Entirely optional, but very much recommended if you want to hit your target from more than 20-more-or-less meters away.
+
+##### Sights #
+Hold the zoom key to use it and zoom in. Great if you want to use your gun from far away. The better tier, the more zoom.
+
+###### available in: #
+- Wood 
+- Iron 
+- Gold 
+- Diamond 
+
+Crafted using 2 prisms in the top and middle, an eyepiece in the top-right, a lens, or the tier below of scope if there is one, in the left, a thin barrel of the right material in the right slot, and a gear in the bottom slot (wooden gear, iron gear, golden gear or diamond gear).
+
+` PE`
+
+`SPB`
+
+` G `
+
+##### Laser Scope #
+Works the same way as the scope, and available in the same materials, however it projects a weak laser beam where you point it, so that you can know for sure where you are aiming. Keep in mind projectiles tend to be affected by gravity, while the laser beam is not.
+
+###### available in: #
+- Iron 
+    - Green 
+    - Red 
+- Gold 
+    - Green 
+    - Red 
+- Diamond 
+    - Green 
+    - Red 
+
+###### recipe: #
+The scope of the right material with the weak laser diode on top of it in the right color.
+
+#### Grip (max: 1) (required)#
+Something to hold onto. Affects recoil and instability.
+
+##### Standard #
+Light materials have high recoil, low kickback and high instability. Heavy materials have low recoil, high kickback, and low instability.
+
+###### available in: #
+- Wood
+- Iron
+- Gold
+
+###### recipe: #
+Crafted with ingots in the top-left, left, bottom-left and bottom.
+
+`I`
+
+`I`
+
+`II`
+
+#### Addons (max: 5): #
+Optional addons that give your guns various boosts. You can have a set amount of one individual type. Not in different tiers, but rather in quantity.
+
+##### Overclocker #
+-upcoming-
+
+##### Coolant #
+-upcoming- (pointless until heat is implemented)
+
+##### Auto Reloader (max: 1)#
+-upcoming-
+
+##### Additional Magazine (max: 2) #
+-upcoming-
+
+##### Super-Glue #
+-upcoming-
+
+##### Silencer (max: 1) #
+-upcoming-
+
+##### Pressure Discharger #
+-upcoming-
