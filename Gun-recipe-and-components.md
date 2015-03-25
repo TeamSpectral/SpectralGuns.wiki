@@ -39,9 +39,109 @@ Fires a fire-charge/fireball, which sets stuff on fire and does devastating dama
 
 ###### recipe: #
 Three blocks (iron blocks, gold blocks or diamond blocks) in the top, bottom-right and bottom, two ingots (iron ingots, gold ingots or diamonds) in the top-left and bottom-left, a magazine of the lesser tier, or a dispenser if lowest tier, in the left, a fire charge in the middle, a furnace in the right, and a lava bucket in the top-right. 
+
 `iBL` 
+
 `MCF`
+
 `iBB`
+
+##### Food #
+Shoots a pourage-like, squishy mix of food with high velocity. Medium fire rate and recoil. Multiple, large projectiles. Hit guaranteed (not literally, doe). Diamonds are incapatible, 'cause you wouldn't want to cover your precious, shiny, glistening diamonds with vomit, would you, now? Mmmmmm... saturating!
+
+###### available in: #
+- Wood 
+- Iron 
+- Gold 
+
+###### recipe: #
+Crafted using 3 pressure plates in the top-left, bottom-left and bottom (wooden, heavy weighted or light weighted pressure plates), a gear in the top (wooden, iron or golden gears), and 2 ingots in the top-right and bottom-right (a block of wooden planks, an iron ingot or a gold ingot), a hopper in the middle, the food magazine of the lesser tier in the left (or if the tier is the lowest, a dispenser), and a container in the right.
+
+`PGI`
+
+`MHC`
+
+`PPI`
+
+##### Shuriken #
+-upcoming-
+
+##### Laser #
+Shoots a straight beam of light that sets things on fire. Takes a few seconds to charge up to maximum power. The higher tier, the faster it gets charged up, the max charge is higher, but so is the power usage. Reloaded with redstone powder. Incapatible with wooden components due to high temperature. The barrel used must be a thin diamond barrel. 
+
+###### available in: #
+- Iron 
+    - green 
+    - red 
+- Gold 
+    - green 
+    - red 
+- Diamond 
+    - green 
+    - red 
+
+###### recipe: #
+Crafted with four ingots (iron ingots, gold ingots or diamonds) in the top, top-left, bottom and bottom-left, two piles of redstone dust in the top-right and bottom-right, an eyepiece in the left, a thin diamond barrel in the middle, and the laser magazine in the lesser tier and the same color, or if tier is the lowest; a lethal laser diode of the right color, in the right.
+
+`iir `
+
+`EBL `
+
+`iir`
+
+##### Grenade #
+-upcoming-
+
+##### Color #
+-upcoming-
+
+##### Quake #
+-upcoming-
+
+##### Fire #
+-upcoming-
+
+##### Frost #
+-upcoming-
+
+##### Iron Nugget #
+-upcoming-
+
+##### Flint #
+-upcoming-
+
+##### Gravel #
+-upcoming-
+
+##### Rubber Ball #
+-upcoming-
+
+##### Blowdart #
+-upcoming-
+
+##### Smoke #
+-upcoming-
+
+##### Slime #
+-upcoming-
+
+##### Air Pressure #
+-upcoming-
+
+##### Water #
+-upcoming-
+
+##### Lava #
+-upcoming-
+
+##### Microwave #
+-upcoming-
+
+##### Paper #
+-upcoming-
+
+##### Eggs #
+-upcoming-
 
 #### Barrel (required): #
 Barrels are used to guide the projectile to make sure it goes in the right direction. The thinner barrel, the better accuracy. Wider barrels can be good, too, though. If your gun fires multiple projectiles, they will spray in every direction, and you can hit multiple targets at once. There are three different sizes: thin, normal, wide and musket. The better the material, the less friction, and thus the projectile looses less power. 
