@@ -161,7 +161,7 @@ Crafted with 2 nuggets (sticks in case of wood) on the top and top-left, 3 ingot
 
 `LGi`
 
-` h `
+_` h `
 
 ##### Boosted #
 Like the standard ones, but powered by redstone. Half the response time, double fire rate, and more power, but doubles recoil.
