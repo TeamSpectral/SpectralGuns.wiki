@@ -186,7 +186,9 @@ An alternative to the boosted variant, which allows you to fire really rapidly! 
 Crafted with the standard variant, with 2 gears on top and bottom of it of the right material, and a piece of redstone on the right of it.
 
 `G `
+
 `TR`
+
 `G `
 
 #### Barrel (required) (max: 1): #
