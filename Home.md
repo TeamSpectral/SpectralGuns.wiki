@@ -1,1 +1,1 @@
-Welcome to the SpectralGuns wiki!
+This is the wiki for the SpectralGuns mod. You can navigate through the sidebar to the right.
