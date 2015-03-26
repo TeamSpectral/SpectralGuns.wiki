@@ -1,7 +1,7 @@
 `This page is still being worked on.`
 
 ### Gun recipe: #
-To craft a gun you need a barrel, a magazine and a trigger mechanism. Optionally, you can also include one scope, one grip, one stock, one reload mechanism, and up to five addons.
+To craft a gun you need a barrel, a magazine, a grip and a trigger mechanism. Optionally, you can also include one scope, one stock, and up to five addons.
 
 ***
 
