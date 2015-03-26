@@ -6,4 +6,4 @@
   - [Aims](https://github.com/TeamSpectral/SpectralGuns/wiki/Gun-recipe-and-components#aim-max-1)
   - [Grips](https://github.com/TeamSpectral/SpectralGuns/wiki/Gun-recipe-and-components#grip-max-1-required)
   - [Addons](https://github.com/TeamSpectral/SpectralGuns/wiki/Gun-recipe-and-components#addons-max-5)
-- [Crafting Recipes](https://github.com/TeamSpectral/SpectralGuns/wiki/Various-Items)
+- [Various Items](https://github.com/TeamSpectral/SpectralGuns/wiki/Various-Items)
