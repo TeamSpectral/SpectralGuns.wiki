@@ -71,5 +71,7 @@ Red Laser Diode:
 
 ##### Shuriken #
 ![](http://i.imgur.com/auBbEY4.png)
-> Throwable weapon (deals ? damage)
-> Upcoming gun projectile
+
+Throwable weapon
+
+Upcoming gun projectile
