@@ -3,6 +3,8 @@
 ### Gun recipe: #
 To craft a gun you need a barrel, a magazine, a grip and a trigger mechanism. Optionally, you can also include one scope, one stock, and up to five addons.
 
+![-pic-](https://github.com/TeamSpectral/SpectralGuns/blob/master/stuff/Pictures/2015-03-23_22.04.59.png)
+
 ***
 
 ### Gun Components: #
