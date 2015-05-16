@@ -77,7 +77,9 @@ Fires ninja throwing stars, also known as shurikens. Does good damage, but has a
 Crafted with four ingots (wooden planks, iron ingots, gold ingots or diamonds) in all four corners, a barrel of the right material in the left, a stick in the middle, a piston in the right, a jukebox in the bottom and the shuriken magazine in the lesser tier, or if tier is the lowest; a dropper, in the top.
 
 'iMi'
+
 'BSP'
+
 'iJi'
 
 ##### Laser #
