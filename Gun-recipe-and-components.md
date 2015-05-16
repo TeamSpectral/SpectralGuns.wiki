@@ -65,10 +65,23 @@ Crafted using 3 pressure plates in the top-left, bottom-left and bottom (wooden,
 `PPI`
 
 ##### Shuriken #
--upcoming-
+Fires ninja throwing stars, also known as shurikens. Does good damage, but has a short range, however both of these increase in the higher tiers. Is fairly precise and has little recoil. Reloaded with shurikens.
+
+###### available in: #
+- Wooden
+- Iron
+- Golden
+- Diamond
+
+###### recipe: #
+Crafted with four ingots (wooden planks, iron ingots, gold ingots or diamonds) in all four corners, a barrel of the right material in the left, a stick in the middle, a piston in the right, a jukebox in the bottom and the shuriken magazine in the lesser tier, or if tier is the lowest; a dropper, in the top.
+
+'iMi'
+'BSP'
+'iJi'
 
 ##### Laser #
-Shoots a straight beam of light that sets things on fire. Takes a few seconds to charge up to maximum power. The higher tier, the faster it gets charged up, the max charge is higher, but so is the power usage. Reloaded with redstone powder. Incapatible with wooden components due to high temperature. The barrel used must be a thin diamond barrel. 
+Shoots a straight beam of light that sets things on fire. Takes a few seconds to charge up to maximum power. The higher tier, the faster it gets charged up and the max charge is higher, but so is the power usage. Reloaded with redstone powder. Incapatible with wooden components due to high temperature. The barrel used must be a thin diamond barrel. 
 
 ###### available in: #
 - Iron 
