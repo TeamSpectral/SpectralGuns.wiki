@@ -1,7 +1,7 @@
 ### Gun recipe: #
 To craft a gun you need a barrel, a magazine, a grip and a trigger mechanism. Optionally, you can also include one scope, one stock, and up to five addons. You also need to have a wrench in the wrench slot. The durability of the wrench goes down every time you interact with the gun slot.
 
-![-pic-](https://github.com/TeamSpectral/SpectralGuns/blob/dev/More/Pictures/2015-03-23_22.04.59.png)
+![-pic-](https://github.com/TeamSpectral/SpectralGuns/blob/dev/Pictures/pre-1.2.2/Crafting%20in%20assembly%20station%20(no%20grip).png?raw=true)
 
 
 ***
