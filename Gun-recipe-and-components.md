@@ -76,11 +76,11 @@ Fires ninja throwing stars, also known as shurikens. Does good damage, but has a
 ###### recipe: #
 Crafted with four ingots (wooden planks, iron ingots, gold ingots or diamonds) in all four corners, a barrel of the right material in the left, a stick in the middle, a piston in the right, a jukebox in the bottom and the shuriken magazine in the lesser tier, or if tier is the lowest; a dropper, in the top.
 
-'iMi'
+`iMi`
 
-'BSP'
+`BSP`
 
-'iJi'
+`iJi'
 
 ##### Laser #
 Shoots a straight beam of light that sets things on fire. Takes a few seconds to charge up to maximum power. The higher tier, the faster it gets charged up and the max charge is higher, but so is the power usage. Reloaded with redstone powder. Incapatible with wooden components due to high temperature. The barrel used must be a thin diamond barrel. 
