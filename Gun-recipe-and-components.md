@@ -18,7 +18,7 @@ How much your screen bobs upwards when you fire, in degrees of arc.
 
 #### Instability #
 
-How much your crosshair is displaced after each fire, in percent. Gets multiplied by recoil and a random 0-1 decimal number. Also increases instability when using a scope.
+How much your crosshair is displaced after each fire, in percent. Gets multiplied by recoil and a random 0-1 decimal number. Also makes the camera move around more when using a scope.
 
 #### Kickback #
 
