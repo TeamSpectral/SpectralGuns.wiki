@@ -3,6 +3,48 @@ To craft a gun you need a barrel, a magazine, a grip and a trigger mechanism. Op
 
 ![-pic-](https://github.com/TeamSpectral/SpectralGuns/blob/dev/Pictures/pre-1.2.2/Crafting%20in%20assembly%20station%20(no%20grip).png?raw=true)
 
+***
+
+### Gun Stats: #
+There are various different stats on your gun that heavily affects how it behaves. all of these are affected by your choice of components. Components will add to, multiply, or in other more advanced ways change stats on your gun.
+
+#### Ammo #
+
+The amount of ammunition that can be stored in the gun.
+
+#### Recoil #
+
+How much your screen bobs upwards when you fire, in degrees of arc.
+
+#### Instability #
+
+How much your crosshair is displaced after each fire, in percent. Gets multiplied by recoil and a random 0-1 decimal number. Also increases instability when using a scope.
+
+#### Kickback #
+
+The velocity that firing will apply to you towards the opposite direction of the projectile, in meters per tick.
+
+#### Spread #
+
+How far the direction of your projectile can be randomly displaced, in degrees of arc.
+
+#### Response Time (sometimes referred to as delay) #
+
+The time between you hitting the trigger and the gun actually firing, in ticks.
+
+#### Fire Rate #
+
+How much time there is between each shot, in ticks.
+
+#### Velocity #
+
+The velocity of the projectile, in meters per tick.
+
+#### Zoom #
+
+What your fov is multiplied by when aiming/zooming, in percent.
+
+####  #
 
 ***
 
