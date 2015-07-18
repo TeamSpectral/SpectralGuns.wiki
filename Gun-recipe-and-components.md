@@ -1,12 +1,14 @@
 ### Gun recipe: #
 To craft a gun you need a barrel, a magazine, a grip and a trigger mechanism. Optionally, you can also include one scope, one stock, and up to five addons. You also need to have a wrench in the wrench slot. The durability of the wrench goes down every time you interact with the gun slot.
 
-![-pic-](https://github.com/TeamSpectral/SpectralGuns/blob/dev/Pictures/pre-1.2.2/Crafting%20in%20assembly%20station%20(no%20grip).png?raw=true)
+![-missing picture! please inform kh or sigurd-](https://github.com/TeamSpectral/SpectralGuns/blob/dev/Pictures/pre-1.2.2/Crafting%20in%20assembly%20station%20(no%20grip).png?raw=true)
 
 ***
 
 ### Gun Stats: #
 There are various different stats on your gun that heavily affects how it behaves. all of these are affected by your choice of components. Components will add to, multiply, or in other more advanced ways change stats on your gun.
+
+![-missing picture! please inform kh or sigurd-](https://github.com/TeamSpectral/SpectralGuns/blob/dev/Pictures/1.2.2/Gun%20stats.png?raw=true)
 
 #### Ammo #
 
@@ -36,15 +38,17 @@ The time between you hitting the trigger and the gun actually firing, in ticks.
 
 How much time there is between each shot, in ticks.
 
-#### Velocity #
-
-The velocity of the projectile, in meters per tick.
-
 #### Zoom #
 
 What your fov is multiplied by when aiming/zooming, in percent.
 
-####  #
+#### Velocity #
+
+The velocity of the projectile, in meters per tick.
+
+#### Projectile Count #
+
+Amount of projectiles created when firing the gun.
 
 ***
 
