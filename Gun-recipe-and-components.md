@@ -1,3 +1,8 @@
+### Assembly Station: #
+This is the block you need to craft guns. It is crafted like this;
+
+![](http://i.imgur.com/v3xhCHi.png?1)
+
 ### Gun recipe: #
 To craft a gun you need a barrel, a magazine, a grip and a trigger mechanism. Optionally, you can also include one scope, one stock, and up to five addons. You also need to have a wrench in the wrench slot. The durability of the wrench goes down every time you interact with the gun slot.
 
