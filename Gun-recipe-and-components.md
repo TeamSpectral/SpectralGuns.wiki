@@ -350,7 +350,7 @@ Crafted with ingots in the top-left, left, bottom-left and bottom.
 
 `II`
 
-#### Addons (max: 5): #
+#### Addons (max: 4): #
 Optional addons that give your guns various boosts. You can have a set amount of one individual type. Not in different tiers, but rather in quantity.
 
 ##### Overclocker #
